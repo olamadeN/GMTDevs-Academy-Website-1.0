@@ -1,37 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+
+<img src="./doc/logo.png" alt="GMTDevs Academy" width="220" />
+
+# GMTDevs Academy
+
+GMTDevs Academy is a technology education platform offering live,
+instructor-led online training in frontend development, backend
+development and UI/UX design.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+
+</div>
+
+---
+
+![GMTDevs website preview](./doc/website-preview.png)
+# GMTDevs Academy
+
+GMTDevs Academy is a technology education platform offering live,
+instructor-led online training in frontend development, backend
+development and UI/UX design. The website introduces the Academy,
+explains its learning approach and pathways, and provides information
+for prospective students and organisations interested in training
+partnerships.
+
+**Live application:** [academy.gmtdevs.com](https://academy.gmtdevs.com)
+
+## Key Features
+
+-   Information about the Academy's live, instructor-led online learning
+    model and small-cohort approach.
+-   Course information for frontend development, backend development and
+    UI/UX design.
+-   Beginner, intermediate and advanced learning pathways for each
+    discipline.
+-   Partnership information for schools, NGOs and other organisations.
+-   Contact and enquiry form with email delivery and an automatic
+    acknowledgement response.
+-   Responsive layouts, reusable interface components and page-level SEO
+    metadata.
+
+## Tech Stack
+
+-   **Frontend:** Next.js, React, JavaScript, CSS Modules.
+-   **Animations:** Motion for React.
+-   **Email integration:** Nodemailer.
+-   **Deployment:** Vercel.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+-   Node.js
+-   npm
+
+### Installation
+
+Clone the repository and move into the project directory:
+
+``` bash
+git clone <repository-url>
+cd <project-directory>
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install the project dependencies:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+``` bash
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Environment Configuration
 
-## Learn More
+Create a `.env.local` file in the project root and configure the
+environment variables required by the application.
 
-To learn more about Next.js, take a look at the following resources:
+The website uses environment variables for its site configuration and
+Nodemailer email integration. Use the exact variable names referenced in
+the project's email configuration. Do not commit `.env.local` or any
+file containing credentials to version control.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+For deployment, configure the same required variables in the Vercel
+project settings.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Run Locally
 
-## Deploy on Vercel
+Start the development server:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+``` bash
+npm run dev
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-"# GMTDevs-Academy-Website-1.0" 
+Open <http://localhost:3000> in your browser.
+
+### Production Build
+
+Create an optimised production build:
+
+``` bash
+npm run build
+```
+
+Run the production build locally:
+
+``` bash
+npm run start
+```
+
+These commands use the standard Next.js project scripts.
+
+## Project Preview
+
+Visit the [live GMTDevs Academy website](https://academy.gmtdevs.com) to
+explore the application.
+
+
+------------------------------------------------------------------------
+
+**Developed and maintained by GMTDevs Global.**
